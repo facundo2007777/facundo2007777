@@ -1,16 +1,17 @@
-## Hi there 👋
+# Facundo
 
-<!--
-**facundo2007777/facundo2007777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering student at UADE**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m studying applied AI and cybersecurity, with an interest in automating repetitive work for businesses.
+My current focus is running language models locally and learning how to test and evaluate AI workflows.
+
+## Tech Stack
+
+Technologies I’m learning and practicing:
+
+- **Languages and markup:** Python, JavaScript, TypeScript, SQL (SQLite), HTML
+- **Infrastructure and tools:** Linux, networking, Docker, Git
+- **APIs, data, and testing:** FastAPI, SQLite, JSONL, pytest
+- **Applied AI:** Local language models, OpenAI-compatible APIs, MCP, benchmarking
